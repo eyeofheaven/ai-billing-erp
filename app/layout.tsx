@@ -17,7 +17,6 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: 'AI Billing ERP - Enterprise Billing & Inventory Automation',
   description: 'AI-powered billing and inventory management platform with OCR processing, forecasting, and analytics',
-  generator: 'v0.app',
   icons: {
     icon: [
       {
